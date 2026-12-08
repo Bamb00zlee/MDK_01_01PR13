@@ -40,7 +40,7 @@ namespace Interface_Патрушева.Elements
         private void DeleteMessage(object sender, MouseButtonEventArgs e)
         {
             ThisMessage.Delete();
-            MainWindow.mainWindow.ParentMessage.Children.Remove(this);
+            MainWindow.mainWindow.parentMessage.Children.Remove(this);
         }
 
         
