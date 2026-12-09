@@ -17,5 +17,8 @@ namespace Interface_Патрушева.Interfaces
         
         // метод удалени сообщения
         void Delete();
+
+        // метод изменения
+        void ChangMessage(Messages messages);
     }
 }

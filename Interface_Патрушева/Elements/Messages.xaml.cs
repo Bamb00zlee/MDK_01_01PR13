@@ -43,7 +43,14 @@ namespace Interface_Патрушева.Elements
             MainWindow.mainWindow.parentMessage.Children.Remove(this);
         }
 
-        
+        // метод изменения соо
+        private void change_message(object sender, MouseButtonEventArgs e)
+        {
+            // текст соо обратно в текст бокс
+            MainWindow.mainWindow.Message.Text = ThisMessage.Message;
 
+            ThisMessage.Delete();
+            MainWindow.mainWindow.parentMessage.Children.Remove(this);
+        }
     }
 }

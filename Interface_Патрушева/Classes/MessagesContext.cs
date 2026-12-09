@@ -25,11 +25,17 @@ namespace Interface_Патрушева.Classes
         public void Delete() =>
             AllMessages.Remove(this);
 
-        // метод добавления/изменения
+        // метод добавления
         public void Save(bool Update = false)
         {
             if (Update == false)
                 AllMessages.Add(this);
+        }
+
+        // метод изменения
+        public void ChangMessage(Messages messages)
+        {
+            
         }
     }
 }
