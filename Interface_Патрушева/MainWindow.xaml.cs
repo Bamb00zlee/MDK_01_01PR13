@@ -1,4 +1,5 @@
 ﻿using Interface_Патрушева.Classes;
+using Microsoft.Win32;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -60,8 +61,24 @@ namespace Interface_Патрушева
         {
             if(e.Key == System.Windows.Input.Key.Enter)
             {
-                if (IdSelectUser == -1) return;
+                if (IdSelectUser == -1) return; // не выбран пользователь
                 MessagesContext newMessages = new MessagesContext(Message.Text, DateTime.Now, IdSelectUser);
+                newMessages.Save();
+                Message.Text = "";
+                SelectUser(null);
+            }
+        }
+
+
+        private void SendImage(object sender, MouseButtonEventArgs e)
+        {
+            if (IdSelectUser == -1) return; // не выбран пользователь
+
+            OpenFileDialog ofd = new OpenFileDialog();
+            ofd.Filter = "Изображения|*.png;*.jpg;*.jpeg;*.bmp";
+            if (ofd.ShowDialog() == true)
+            {
+                MessagesContext newMessages = new MessagesContext(Message.Text, DateTime.Now, IdSelectUser, ofd.FileName);
                 newMessages.Save();
                 Message.Text = "";
                 SelectUser(null);

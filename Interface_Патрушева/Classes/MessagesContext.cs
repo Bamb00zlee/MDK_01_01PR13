@@ -13,10 +13,12 @@ namespace Interface_Патрушева.Classes
         public static List<Messages> AllMessages;
         public MessagesContext() => All(out AllMessages);
 
-        public MessagesContext(string Message, DateTime Create, int IdUser) : base(Message, Create, IdUser)
+        //конструктор наличие изображение не обязательно
+        public MessagesContext(string message, DateTime create, int idUser, string imgPath = null) : base(message, create, idUser)
         {
-
+            ImgPath = imgPath;
         }
+
 
         public void All(out List<Messages> Messages) =>
             Messages = new List<Messages>();

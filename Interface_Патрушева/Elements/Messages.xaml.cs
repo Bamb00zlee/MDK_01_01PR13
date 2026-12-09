@@ -34,6 +34,16 @@ namespace Interface_Патрушева.Elements
 
             //отображение даты соо
             Data.Text = messages.Create.ToString("dd.MM.yyyy");
+
+            // картинка, если есть
+            if (!string.IsNullOrEmpty(messages.ImgPath))
+            {
+                MessageImage.Source = new BitmapImage(new Uri(messages.ImgPath));
+            }
+            else
+            {
+                MessageImage.Visibility = Visibility.Collapsed;
+            }
         }
 
         // метод удаления соо

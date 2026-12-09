@@ -25,23 +25,36 @@
                 Grid.Column="1"
                 Margin="10,10,10,65">
                 <StackPanel x:Name="parentMessage">
-                    
+
                 </StackPanel>
             </ScrollViewer>
             <TextBox 
                 x:Name="Message"
                 Padding="5"
-                Margin="10,0,10,10"
-                Grid.Column="1"
+                Margin="10,0,63,10"
                 Height="50"
                 VerticalAlignment="Bottom"
                 Background="Black"
                 Foreground="White"
                 KeyUp="SendMessages">
+
                 <TextBox.Effect>
                     <DropShadowEffect/>
                 </TextBox.Effect>
             </TextBox>
+            <Border
+                Width="41"
+                Height="26"
+                Margin="482,386,0,0"
+                HorizontalAlignment="Left"
+                VerticalAlignment="Top"
+                MouseLeftButtonUp = "SendImage">
+                <Border.Background>
+                    <ImageBrush
+                        ImageSource="/Interface_Патрушева;component/Images/icon_foto.jpg" 
+                        Stretch="UniformToFill"/>
+                </Border.Background>
+            </Border>
         </Grid>
 
 

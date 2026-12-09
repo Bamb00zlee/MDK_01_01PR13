@@ -114,7 +114,9 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
-  <ItemGroup />
+  <ItemGroup>
+    <Resource Include="Images\icon_foto.jpg" />
+  </ItemGroup>
   <ItemGroup>
     <Resource Include="Images\casper_img.jpg" />
   </ItemGroup>

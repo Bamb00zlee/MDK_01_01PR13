@@ -10,7 +10,7 @@ namespace Interface_Патрушева.Models
     {
         public int Id { get; set; }
         public string Message { get; set; }
-
+        public string ImgPath { get; set; }
         public DateTime Create {  get; set; }
         public int IdUser { get; set; }
         public Messages()
